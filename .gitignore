@@ -1,0 +1,42 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+
+# 虛擬環境
+jable/
+venv/
+env/
+.venv/
+
+# 影片與暫存檔
+*.mp4
+*.ts
+*.m3u8
+*.jpg
+*.png
+
+# macOS
+*.DS_store
+.DS_Store
+
+# ChromeDriver（自動下載，不需 commit）
+chromedriver*
+chromedriver-win64/
+
+# 下載資料夾（影片可能很大）
+download/
+downloads/
+
+# 歷史記錄
+download_history.json
+
+# IDE
+.vscode/
+.idea/
+
+# 環境變數
+.env
+
+# Claude Code 設定
+.claude/
